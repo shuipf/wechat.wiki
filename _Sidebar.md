@@ -1,2 +1,2 @@
 - 基础支持
-    - [缓存](/wiki/wechat_cache)
+    - [缓存](https://github.com/shuipf/wechat/wiki/wechat_cache)
